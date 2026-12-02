@@ -72,5 +72,6 @@ This is a fork of RadioLib, a hardware-abstraction and protocol library for many
 - For actual RF validation, record the transceiver, board, antenna, region, frequency, modulation, power, and test setup. Do not use an emulator to claim RF sensitivity, range, timing, or interoperability.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `jgromes/RadioLib`.
 
 RadioLib is a fork. Verify the actual parent/source remote and compare upstream drivers, radio protocols, MCU support, issues, and releases before updates. RF behavior requires physical validation.
